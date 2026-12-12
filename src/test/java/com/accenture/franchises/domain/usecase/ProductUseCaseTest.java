@@ -31,9 +31,6 @@ class ProductUseCaseTest {
     @InjectMocks
     private ProductUseCase productUseCase;
 
-    // Add your test methods here for ProductUseCase
-    //agregar producto, stock negativo, borrar producto, actualizar stock, actualizar nombre, no encontrado).
-
     @Test
     void addProductToBranch_shouldSaveProduct_whenBranchExists() {
         Product saved = new Product("p1", "Producto A", "b1", 10);
