@@ -1,0 +1,8 @@
+mongodbatlas_public_key  = "your-atlas-public-key"
+mongodbatlas_private_key = "your-atlas-private-key"
+org_id                   = "your-atlas-org-id"
+project_name             = "franchises-api"
+cluster_name             = "franchises-cluster"
+db_username              = "franchises_app"
+db_password              = "change-me-strong-password"
+allowed_cidr_block       = "0.0.0.0/0"
