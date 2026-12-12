@@ -349,4 +349,26 @@ class FranchiseRouterTest {
                 .expectBody()
                 .jsonPath("$.status").isEqualTo(404);
     }
+
+    @Test
+    void statusEndpoint_shouldReturn200_whenServiceIsUp() {
+        webTestClient.get()
+                .uri("/health")
+                .exchange()
+                .expectStatus().isOk()
+                .expectBody()
+                .jsonPath("$.status").isEqualTo("UP")
+                .jsonPath("$.service").isEqualTo("franchises-api");
+    }
+
+    @Test
+    void pingEndpoint_shouldReturn200_whenServiceIsUp() {
+        webTestClient.get()
+                .uri("/ping")
+                .exchange()
+                .expectStatus().isOk()
+                .expectBody()
+                .jsonPath("$.message").isEqualTo("pong");
+    }
+    
 }
