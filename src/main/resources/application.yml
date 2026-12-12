@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: franchises-api
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/franchises_db}
+  data:
+    mongodb:
+      auto-index-creation: true
+
+server:
+  port: ${PORT:8080}
